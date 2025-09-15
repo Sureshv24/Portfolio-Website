@@ -1,0 +1,224 @@
+
+.heading-c{
+  text-align: center;
+  margin-bottom: 15px;
+}
+.C-container{
+   max-width: 1140px;
+   margin:auto;
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   padding-bottom: 5rem;
+   margin-left: 45px;
+}
+.C-card{
+  background-color: black;
+  padding: 1.2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+.C-card img{
+  width: 100%;
+  height: 80%;
+  border-color: blueviolet;
+  border-style: solid;
+  transition: transform 0.4s ease;
+}
+.C2-card{
+  background-color: black;
+  padding: 1.2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+.C2-card img{
+  width: 100%;
+  height: 90%;
+  border-color: blueviolet;
+  border-style: solid;
+  transition: transform 0.4s ease;
+}
+.C3-card{
+  background-color: black;
+  padding: 1.2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+.C3-card img{
+  width: 100%;
+  height: 90%;
+  border-color: blueviolet;
+  border-style: solid;
+  transition: transform 0.4s ease;
+}
+.C4-card{
+  background-color: black;
+  padding: 1.2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+.C4-card img{
+  width: 70%;
+  border-color: blueviolet;
+  border-style: solid;
+  transition: transform 0.4s ease;
+}
+.C5-card{
+  background-color: black;
+  padding: 1.2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+  .C5-card img{
+  width: 100%;
+  height: 80%;
+  border-color: blueviolet;
+  border-style: solid;
+  transition: transform 0.4s ease;
+}
+.C6-card{
+  background-color: black;
+  padding: 1.2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+.C6-card img{
+  width: 100%;
+  height: 90%;
+  border-color: blueviolet;
+  border-style: solid;
+  transition: transform 0.4s ease;
+}
+.C4-card p {
+  margin-top: 5px;
+  padding: 13px;
+  height: 25px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: blueviolet;
+}
+.C-card p {
+  margin-top: 5px;
+  padding: 13px;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: blueviolet;
+}
+.C5-card p {
+  margin-top: 5px;
+  padding: 13px;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: blueviolet;
+}
+.C2-card p {
+  margin-top: 5px;
+  padding: 13px;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: blueviolet;
+}
+.C3-card p{
+  margin-left: 0px;
+  margin-top: 5px;
+  padding: 13px;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: blueviolet;
+}
+.C6-card p{
+  margin-left: 0px;
+  margin-top: 5px;
+  padding: 13px;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: blueviolet;
+}
+.C-card:hover {
+  transform: translateY(-10px) scale(1.03); /* lift + zoom card */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.C-card:hover img {
+  transform: scale(1.05); /* zoom image only */
+}
+.C2-card:hover {
+  transform: translateY(-10px) scale(1.03); /* lift + zoom card */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.C2-card:hover img {
+  transform: scale(1.05); /* zoom image only */
+}
+.C3-card:hover {
+  transform: translateY(-10px) scale(1.03); /* lift + zoom card */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.C3-card:hover img {
+  transform: scale(1.05); /* zoom image only */
+}
+.C4-card:hover {
+  transform: translateY(-10px) scale(1.03); /* lift + zoom card */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.C4-card:hover img {
+  transform: scale(1.05); /* zoom image only */
+}
+.C5-card:hover {
+  transform: translateY(-10px) scale(1.03); /* lift + zoom card */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.C5-card:hover img {
+  transform: scale(1.05); /* zoom image only */
+}
+
+.C6-card:hover {
+  transform: translateY(-10px) scale(1.03); /* lift + zoom card */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+ 
+}
+
+.C6-card:hover img {
+  transform: scale(1.05); /* zoom image only */
+}
+.c-title{
+  color: white;
+  padding: 1rem 0;
+}
+.c-details p {
+  padding-bottom: 1rem ;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+@media(max-width:740px){
+  .C-container{
+    max-width: 90%;
+    margin: auto;
+    grid-template-columns: 1fr;
+  }
+  .C3-card img{
+     margin-left: 1px;
+     margin-top: 15px;
+  }
+  .C3-card p{
+    margin-left: 1px;
+  }
+}
